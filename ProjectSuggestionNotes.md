@@ -1,18 +1,15 @@
-#summary Notes from previously suggested tasks
-#labels mentors
-
-= Introduction =
+# Introduction
 
 These are notes from task suggestions which came in while we were planning the contest.  This information is here for historical context only.  The authoritative source of tasks for contestants is the Open issues list.  These notes may diverge from the final tasks as they were written up.  When in doubt, follow the instructions in the task and ask questions on the mailing list.
 
 
-== rosettacode.org ==
+## rosettacode.org
 
 "Simple programming problems" solved in multiple prog languages
 
 Michael Mol suggests:
 
-{{{
+```
 > -> Rosetta Code, where simple programming problems
 > -> are solved in as many as 79 programming languages.  While most of the
 > -> tasks (a shade under 80%) already have Python solutions, there are a
@@ -59,15 +56,15 @@ http://rosettacode.org/rosettacode/w/index.php?title=Pattern_Matching
 http://rosettacode.org/rosettacode/w/index.php?title=XML_and_XPath
 
 
-}}}
+```
 
-== Port small and useful 3rd party packages to Py3K ==
+## Port small and useful 3rd party packages to Py3K
 
 Author: Titus Brown
 
 We would need to pick a few packages that are simple, have good unit tests, and yet are useful.  simplejson is one nominee... we could solicit input from the community pretty easily on this, without saying why we're looking for such packages.
 
-== Rewrite tests for the standard library that do not use unittest or doctest. ==
+## Rewrite tests for the standard library that do not use unittest or doctest.
 
 Author: bcannon
 
@@ -75,20 +72,20 @@ Python's standard library has been around for a long time.  It has grown and cha
 
 Some tests still exist that do not use the unittest or doctest modules.  Those two modules are the preferred way for tests to be written.  If would be helpful in terms of ease of maintenance and readability to update any and all tests to use either unittest or doctest.
 
-=== Tests that need updating ===
+### Tests that need updating
 
 This list is in no way exhaustive!
 
-  * test_struct
+  * test\_struct
 
 
-== Sync docstrings with docs ==
+## Sync docstrings with docs
 
 Author: Georg Brandl
 
 Sync up docstrings and written documentation (make sure the docstring contain all essential information from the docs, and the docs contain everything the docstring does) in library code
 
-==Add code examples to the docs==
+## Add code examples to the docs
 
 Author: Georg Brandl
 
@@ -120,41 +117,41 @@ compiler docs (kumar) AST => Abstract Syntax Tree
 
 http://docs.python.org/dev/library/undoc.html
 
-    - multimedia stuff; videoreader - applesingle? 
+> - multimedia stuff; videoreader - applesingle?
 
-== Document undocumented C API functions ==
+## Document undocumented C API functions
 
 Author: Georg Brandl
 
 There are quite a few C APIs undocumented, e.g. the `PySys_*` set of functions. Documenting them isn't too hard, you should understand C and a bit of the Python C API.
 
-==have students prepare short tutorials like those at ShowMeDo.com==
+## have students prepare short tutorials like those at ShowMeDo.com
 
-=== Pros ===
+### Pros
 
-  * The [http://www.youtube.com YouTube] generation thinks user-generated video is cool.
+  * The [YouTube](http://www.youtube.com) generation thinks user-generated video is cool.
   * People at all skills levels could take part (i.e., lower cost of entry than hacking the core library).
   * This project would attract people with skills in areas other than pure hacking (i.e., we wouldn't be preaching to the converted).
   * Students would be able to understand/appreciate/review other students' work.
   * People could contribute by doing an ABC-language version of someone else's XYZ-language contribution.
-  * A "best of" show would make a great [http://www.pycon.org/ PyCon] event.
+  * A "best of" show would make a great [PyCon](http://www.pycon.org/) event.
 
-=== Cons ===
+### Cons
 
   * Doesn't add new capabilities to Python, the standard library, or related tools.
 
 
 Comment by ti...@idyll.org, Nov 19, 2007
 
-    - checking out, configuring, and compiling Python26/30 on linux, win,
+> - checking out, configuring, and compiling Python26/30 on linux, win,
 
-        or mac os x; 
+> or mac os x;
 
-    - running the regression tests with code coverage - running pystone benchmarks 
+> - running the regression tests with code coverage - running pystone benchmarks
 
-    - building a simple calculator module and writing unit tests for it 
+> - building a simple calculator module and writing unit tests for it
 
-== Log file reporting and visualization ==
+## Log file reporting and visualization
 
 Author: Grig Gheorghiu
 
@@ -166,16 +163,16 @@ The goal of this mini-project is to replicate and possibly enhance the software 
   * Assuming you have all the relevant log data in a database, write a tool that uses a graphics library to show the data in various ways
   * Write a visualization program using OpenGL that operates on a live log by parsing out its relevant data, then showing it in real time (no database)
 
-== Miscellaneous notes from Titus ==
+## Miscellaneous notes from Titus
 
 poorly organized ;)
 
-[http://blog.fishsoup.net/2007/11/10/reinteract-better-interactive-python/ Reinteract] seems ripe for contribution/screencast.
+[Reinteract](http://blog.fishsoup.net/2007/11/10/reinteract-better-interactive-python/) seems ripe for contribution/screencast.
 
 Modules to focus on: [http://www.algorithm.co.il/blogs/index.php/programming/python/python-module-usage-statistics/
- Python module usage stats]
+> Python module usage stats]
 
-[http://nltk.sf.net NLTK] has a great list of TODOs; might be a bit much for high school and younger, though.
+[NLTK](http://nltk.sf.net) has a great list of TODOs; might be a bit much for high school and younger, though.
 
 pygame, pgu, and [svn://www.imitationpickles.org/pug/trunk pug] could all use help & they're pretty sexy.
 

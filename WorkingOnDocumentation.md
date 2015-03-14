@@ -1,9 +1,6 @@
-#summary Instructions for working on Python docs
-#labels students
-
 This page aims to help you with working on the Python documentation.
 
-=== About the docs ===
+### About the docs
 
 The docs for new versions (2.6 and 3.0), which you'll be working on,
 are written in reStructuredText (reST), which you may already know since
@@ -13,7 +10,7 @@ adds a few elements to the basic reST elements, to help writing
 readable and concise source.
 
 An introduction to reST, as well as a complete description of Python's own
-syntax elements, can be found in the [http://docs.python.org/dev/documenting/index.html "Documenting Python" document] within the docs.
+syntax elements, can be found in the ["Documenting Python" document](http://docs.python.org/dev/documenting/index.html) within the docs.
 
 However, you most probably won't need to read through that document since
 just looking into some documentation source is usually enough to get the
@@ -22,7 +19,7 @@ hang of it.
 You can find daily builds of the 2.6 and 3.0 documentation at
 http://docs.python.org/dev/ and http://docs.python.org/dev/3.0/, respectively.
 
-=== Getting the source ===
+### Getting the source
 
 The documentation source is in Subversion at http://svn.python.org/projects/python/trunk/Doc for 2.6 and http://svn.python.org/projects/python/branches/py3k/Doc for 3.0. (If your task does not specifically refer to Python 3.0, you will be working with the 2.6 docs.)
 
@@ -33,12 +30,12 @@ Although you could edit the documentation without ever building it,
 it is always nice to see the finished look of your work.
 To build the documentation, that is, convert the source to HTML pages,
 it should be enough to issue a `make html` inside the Doc directory if you're
-using Linux. Under Windows, you need to check out some dependencies 
+using Linux. Under Windows, you need to check out some dependencies
 and issue build commands yourself as described in the `Doc/README.txt` file.
 Contact your mentor if you need help with this.
 
 
-=== Working on the docs ===
+### Working on the docs
 
 The docs are split into eleven sections. You will be most likely working in
 the library reference, the C API reference or the "Using Python" document.

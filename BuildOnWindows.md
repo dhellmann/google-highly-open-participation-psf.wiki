@@ -1,7 +1,4 @@
-#summary Build on Windows
-#labels testing
-
-= Build on Windows =
+# Build on Windows
 
 Author: Titus Brown
 
